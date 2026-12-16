@@ -1,0 +1,62 @@
+xsim 2024.1; perf = ntt_core_v3 files + FuseNTT_top; res = r6_core + FuseNTT_res_top
+perf_768_3 single: ISOLATED N=768 sets=3 NTT=1180..1180 INTT=1181..1181
+perf_768_3 single: RELEASE_PASS N=768 sets=3 jobs=24 coefficients=18432 negative_lanes=5389 stalled_beats=0 peak=1
+perf_768_3 stress: RESET_PASS N=768 sets=3 load compute pending_output
+perf_768_3 stress: RELEASE_PASS N=768 sets=3 jobs=24 coefficients=18432 negative_lanes=6145 stalled_beats=4277 peak=3
+perf_768_3 corrupt: rejected E_COEFF N=768 sets=3 job=0 vector=0 coeff=0 got=0000 expected=001
+perf_768_3 tput_ntt: TPUT N=768 sets=3 mode=1 batch_cycles=95160 cycles_per_transform=793.00
+perf_768_3 tput_ntt: RELEASE_PASS N=768 sets=3 jobs=128 coefficients=98304 negative_lanes=28135 stalled_beats=0 peak=3
+perf_768_3 tput_intt: TPUT N=768 sets=3 mode=0 batch_cycles=95280 cycles_per_transform=794.00
+perf_768_3 tput_intt: RELEASE_PASS N=768 sets=3 jobs=128 coefficients=98304 negative_lanes=28078 stalled_beats=0 peak=3
+perf_768_3 flag: FLAG_PASS NSETS=3 checks=438257 (reset held 437680, running 577) flagged=343194 running_flagged=4 matched_coefficients=1536
+perf_768_2 single: ISOLATED N=768 sets=2 NTT=1180..1180 INTT=1181..1181
+perf_768_2 single: RELEASE_PASS N=768 sets=2 jobs=24 coefficients=18432 negative_lanes=5389 stalled_beats=0 peak=1
+perf_768_2 stress: RESET_PASS N=768 sets=2 load compute pending_output
+perf_768_2 stress: RELEASE_PASS N=768 sets=2 jobs=24 coefficients=18432 negative_lanes=6145 stalled_beats=4266 peak=2
+perf_768_2 corrupt: rejected E_COEFF N=768 sets=2 job=0 vector=0 coeff=0 got=0000 expected=001
+perf_768_2 tput_ntt: TPUT N=768 sets=2 mode=1 batch_cycles=118200 cycles_per_transform=985.00
+perf_768_2 tput_ntt: RELEASE_PASS N=768 sets=2 jobs=128 coefficients=98304 negative_lanes=28135 stalled_beats=0 peak=2
+perf_768_2 tput_intt: TPUT N=768 sets=2 mode=0 batch_cycles=118320 cycles_per_transform=986.00
+perf_768_2 tput_intt: RELEASE_PASS N=768 sets=2 jobs=128 coefficients=98304 negative_lanes=28078 stalled_beats=0 peak=2
+perf_768_2 flag: FLAG_PASS NSETS=2 checks=438257 (reset held 437680, running 577) flagged=343194 running_flagged=4 matched_coefficients=1536
+perf_864_2 single: ISOLATED N=864 sets=2 NTT=30676..30676 INTT=31252..31252
+perf_864_2 single: RELEASE_PASS N=864 sets=2 jobs=24 coefficients=20736 negative_lanes=6043 stalled_beats=0 peak=1
+perf_864_2 stress: RESET_PASS N=864 sets=2 load compute pending_output
+perf_864_2 stress: RELEASE_PASS N=864 sets=2 jobs=24 coefficients=20736 negative_lanes=6865 stalled_beats=4757 peak=2
+perf_864_2 corrupt: rejected E_COEFF N=864 sets=2 job=0 vector=0 coeff=0 got=0000 expected=001
+perf_864_3 single: ISOLATED N=864 sets=3 NTT=30676..30676 INTT=31252..31252
+perf_864_3 single: RELEASE_PASS N=864 sets=3 jobs=24 coefficients=20736 negative_lanes=6043 stalled_beats=0 peak=1
+perf_864_3 stress: RESET_PASS N=864 sets=3 load compute pending_output
+perf_864_3 stress: RELEASE_PASS N=864 sets=3 jobs=24 coefficients=20736 negative_lanes=6865 stalled_beats=4703 peak=3
+perf_864_3 corrupt: rejected E_COEFF N=864 sets=3 job=0 vector=0 coeff=0 got=0000 expected=001
+perf_1152_2 single: ISOLATED N=1152 sets=2 NTT=40900..40900 INTT=41668..41668
+perf_1152_2 single: RELEASE_PASS N=1152 sets=2 jobs=24 coefficients=27648 negative_lanes=8018 stalled_beats=0 peak=1
+perf_1152_2 stress: RESET_PASS N=1152 sets=2 load compute pending_output
+perf_1152_2 stress: RELEASE_PASS N=1152 sets=2 jobs=24 coefficients=27648 negative_lanes=9164 stalled_beats=6119 peak=2
+perf_1152_2 corrupt: rejected E_COEFF N=1152 sets=2 job=0 vector=0 coeff=0 got=0000 expected=001
+perf_1152_3 single: ISOLATED N=1152 sets=3 NTT=40900..40900 INTT=41668..41668
+perf_1152_3 single: RELEASE_PASS N=1152 sets=3 jobs=24 coefficients=27648 negative_lanes=8018 stalled_beats=0 peak=1
+perf_1152_3 stress: RESET_PASS N=1152 sets=3 load compute pending_output
+perf_1152_3 stress: RELEASE_PASS N=1152 sets=3 jobs=24 coefficients=27648 negative_lanes=9164 stalled_beats=6335 peak=3
+perf_1152_3 corrupt: rejected E_COEFF N=1152 sets=3 job=0 vector=0 coeff=0 got=0000 expected=001
+res_768_2 single: ISOLATED N=768 sets=2 NTT=1665..1665 INTT=1666..1666
+res_768_2 single: RELEASE_PASS N=768 sets=2 jobs=24 coefficients=18432 negative_lanes=5389 stalled_beats=0 peak=1
+res_768_2 stress: RESET_PASS N=768 sets=2 load compute pending_output
+res_768_2 stress: RELEASE_PASS N=768 sets=2 jobs=24 coefficients=18432 negative_lanes=6145 stalled_beats=4077 peak=2
+res_768_2 corrupt: rejected E_COEFF N=768 sets=2 job=0 vector=0 coeff=0 got=0000 expected=001
+res_768_2 tput_ntt: TPUT N=768 sets=2 mode=1 batch_cycles=176400 cycles_per_transform=1470.00
+res_768_2 tput_ntt: RELEASE_PASS N=768 sets=2 jobs=128 coefficients=98304 negative_lanes=28135 stalled_beats=0 peak=2
+res_768_2 tput_intt: TPUT N=768 sets=2 mode=0 batch_cycles=176520 cycles_per_transform=1471.00
+res_768_2 tput_intt: RELEASE_PASS N=768 sets=2 jobs=128 coefficients=98304 negative_lanes=28078 stalled_beats=0 peak=2
+res_768_2 flag: FLAG_PASS NSETS=2 checks=438257 (reset held 437680, running 577) flagged=343193 running_flagged=4 matched_coefficients=1536
+res_768_3 single: ISOLATED N=768 sets=3 NTT=1665..1665 INTT=1666..1666
+res_768_3 single: RELEASE_PASS N=768 sets=3 jobs=24 coefficients=18432 negative_lanes=5389 stalled_beats=0 peak=1
+res_768_3 stress: RESET_PASS N=768 sets=3 load compute pending_output
+res_768_3 stress: RELEASE_PASS N=768 sets=3 jobs=24 coefficients=18432 negative_lanes=6145 stalled_beats=4249 peak=3
+res_768_3 corrupt: rejected E_COEFF N=768 sets=3 job=0 vector=0 coeff=0 got=0000 expected=001
+res_768_3 tput_ntt: TPUT N=768 sets=3 mode=1 batch_cycles=153360 cycles_per_transform=1278.00
+res_768_3 tput_ntt: RELEASE_PASS N=768 sets=3 jobs=128 coefficients=98304 negative_lanes=28135 stalled_beats=0 peak=3
+res_768_3 tput_intt: TPUT N=768 sets=3 mode=0 batch_cycles=153480 cycles_per_transform=1279.00
+res_768_3 tput_intt: RELEASE_PASS N=768 sets=3 jobs=128 coefficients=98304 negative_lanes=28078 stalled_beats=0 peak=3
+res_768_3 flag: FLAG_PASS NSETS=3 checks=438257 (reset held 437680, running 577) flagged=343193 running_flagged=4 matched_coefficients=1536
+XSIM_DONE perf_768_3 perf_768_2 perf_864_2 perf_864_3 perf_1152_2 perf_1152_3 res_768_2 res_768_3

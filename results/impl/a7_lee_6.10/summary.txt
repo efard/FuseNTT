@@ -1,0 +1,1 @@
+design=lee part=xc7a200tfbg484-2 period_ns=6.10 wns_ns=0.026 whs_ns=0.101 fmax_mhz=164.6 levels=12 start=u_but/v0_4_reg[2]/C end=u_but/o0_5_reg[11]/D

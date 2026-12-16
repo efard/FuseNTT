@@ -1,0 +1,1 @@
+design=perf3 part=xczu4ev-sfvc784-1-e period_ns=3.45 wns_ns=0.115 whs_ns=0.043 fmax_mhz=299.9 levels=7 start=g_fused.u_core/g_fuse_late.u_second/g_mul.u_mul0/t1_reg/DSP_M_DATA_INST/CLK end=g_fused.u_core/g_fuse_late.u_second/g_mul.u_mul0/u2_reg[16]/D

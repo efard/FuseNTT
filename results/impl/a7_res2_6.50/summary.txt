@@ -1,0 +1,1 @@
+design=res2 part=xc7a200tfbg484-2 period_ns=6.50 wns_ns=0.249 whs_ns=0.059 fmax_mhz=160.0 levels=5 start=u_core/f5_c_reg[3][1]/C end=u_core/u_but/g_mul.u_mul1/t1_reg/A[8]

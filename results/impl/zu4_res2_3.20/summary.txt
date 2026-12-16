@@ -1,0 +1,1 @@
+design=res2 part=xczu4ev-sfvc784-1-e period_ns=3.20 wns_ns=0.169 whs_ns=0.039 fmax_mhz=329.9 levels=11 start=u_core/u_but/g_mul.u_mul1/p31_carry__2_i_1__0_psdsp_14/C end=u_core/u_but/g_mul.u_mul1/p3_reg[12]/D

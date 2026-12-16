@@ -1,0 +1,1 @@
+design=res2 part=xczu4ev-sfvc784-1-e period_ns=3.05 wns_ns=0.104 whs_ns=0.046 fmax_mhz=339.4 levels=9 start=u_core/f5_c_reg[1][5]/C end=u_core/u_but/g_mul.u_mul0/t1_reg/DSP_OUTPUT_INST/ALU_OUT[17]

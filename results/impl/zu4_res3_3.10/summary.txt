@@ -1,0 +1,1 @@
+design=res3 part=xczu4ev-sfvc784-1-e period_ns=3.10 wns_ns=0.042 whs_ns=0.044 fmax_mhz=327.0 levels=7 start=u_core/u_but/g_mul.u_mul1/t1_reg/DSP_M_DATA_INST/CLK end=u_core/u_but/g_mul.u_mul1/p31_carry__2_i_1__0_psdsp/D

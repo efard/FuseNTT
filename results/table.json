@@ -1,0 +1,463 @@
+{
+ "a7_lee": {
+  "part": "Artix-7 XC7A200T-2 (xc7a200tfbg484-2)",
+  "design": "Lee et al. rebuild (lee_ntt_core)",
+  "best": {
+   "period": 6.1,
+   "wns": 0.026,
+   "whs": 0.101,
+   "levels": 12,
+   "wpws": 2.196,
+   "met": true,
+   "lut": 2292,
+   "ff": 1115,
+   "dsp": 6,
+   "ramb18": 5,
+   "ramb36": 0
+  },
+  "fmax_mhz": 163.9344262295082,
+  "cycles": null,
+  "runs": [
+   {
+    "period": 6.1,
+    "wns": 0.026,
+    "whs": 0.101,
+    "levels": 12,
+    "wpws": 2.196,
+    "met": true,
+    "lut": 2292,
+    "ff": 1115,
+    "dsp": 6,
+    "ramb18": 5,
+    "ramb36": 0
+   },
+   {
+    "period": 6.4,
+    "wns": 0.305,
+    "whs": 0.106,
+    "levels": 5,
+    "wpws": 2.346,
+    "met": true,
+    "lut": 2290,
+    "ff": 1115,
+    "dsp": 6,
+    "ramb18": 5,
+    "ramb36": 0
+   },
+   {
+    "period": 6.55,
+    "wns": 0.16,
+    "whs": 0.061,
+    "levels": 6,
+    "wpws": 2.421,
+    "met": true,
+    "lut": 2292,
+    "ff": 1115,
+    "dsp": 6,
+    "ramb18": 5,
+    "ramb36": 0
+   },
+   {
+    "period": 7.0,
+    "wns": 0.453,
+    "whs": 0.114,
+    "levels": 5,
+    "wpws": 2.646,
+    "met": true,
+    "lut": 2293,
+    "ff": 1115,
+    "dsp": 6,
+    "ramb18": 5,
+    "ramb36": 0
+   }
+  ]
+ },
+ "a7_res2": {
+  "part": "Artix-7 XC7A200T-2 (xc7a200tfbg484-2)",
+  "design": "FuseNTT_res_top, two sets",
+  "best": {
+   "period": 6.35,
+   "wns": 0.12,
+   "whs": 0.073,
+   "levels": 4,
+   "wpws": 2.045,
+   "met": true,
+   "lut": 4876,
+   "ff": 2401,
+   "dsp": 4,
+   "ramb18": 5,
+   "ramb36": 0
+  },
+  "fmax_mhz": 157.48031496062993,
+  "cycles": {
+   "single": [
+    1665,
+    1666
+   ],
+   "stream": [
+    1470.0,
+    1471.0
+   ]
+  },
+  "runs": [
+   {
+    "period": 6.25,
+    "wns": -0.203,
+    "whs": 0.059,
+    "levels": 6,
+    "wpws": 1.995,
+    "met": false,
+    "lut": 4879,
+    "ff": 2401,
+    "dsp": 4,
+    "ramb18": 5,
+    "ramb36": 0
+   },
+   {
+    "period": 6.3,
+    "wns": -0.007,
+    "whs": 0.06,
+    "levels": 6,
+    "wpws": 2.02,
+    "met": false,
+    "lut": 4879,
+    "ff": 2401,
+    "dsp": 4,
+    "ramb18": 5,
+    "ramb36": 0
+   },
+   {
+    "period": 6.35,
+    "wns": 0.12,
+    "whs": 0.073,
+    "levels": 4,
+    "wpws": 2.045,
+    "met": true,
+    "lut": 4876,
+    "ff": 2401,
+    "dsp": 4,
+    "ramb18": 5,
+    "ramb36": 0
+   },
+   {
+    "period": 6.5,
+    "wns": 0.249,
+    "whs": 0.059,
+    "levels": 5,
+    "wpws": 2.12,
+    "met": true,
+    "lut": 4879,
+    "ff": 2401,
+    "dsp": 4,
+    "ramb18": 5,
+    "ramb36": 0
+   }
+  ]
+ },
+ "a7_res3": {
+  "part": "Artix-7 XC7A200T-2 (xc7a200tfbg484-2)",
+  "design": "FuseNTT_res_top, three sets",
+  "best": {
+   "period": 6.6,
+   "wns": 0.025,
+   "whs": 0.059,
+   "levels": 4,
+   "wpws": 2.17,
+   "met": true,
+   "lut": 4694,
+   "ff": 2402,
+   "dsp": 4,
+   "ramb18": 7,
+   "ramb36": 0
+  },
+  "fmax_mhz": 151.51515151515153,
+  "cycles": {
+   "single": [
+    1665,
+    1666
+   ],
+   "stream": [
+    1278.0,
+    1279.0
+   ]
+  },
+  "runs": [
+   {
+    "period": 6.45,
+    "wns": -0.13,
+    "whs": 0.072,
+    "levels": 6,
+    "wpws": 2.095,
+    "met": false,
+    "lut": 4692,
+    "ff": 2402,
+    "dsp": 4,
+    "ramb18": 7,
+    "ramb36": 0
+   },
+   {
+    "period": 6.6,
+    "wns": 0.025,
+    "whs": 0.059,
+    "levels": 4,
+    "wpws": 2.17,
+    "met": true,
+    "lut": 4694,
+    "ff": 2402,
+    "dsp": 4,
+    "ramb18": 7,
+    "ramb36": 0
+   }
+  ]
+ },
+ "a7_perf3": {
+  "part": "Artix-7 XC7A200T-2 (xc7a200tfbg484-2)",
+  "design": "FuseNTT_top, three sets",
+  "best": {
+   "period": 8.0,
+   "wns": 0.036,
+   "whs": 0.083,
+   "levels": 7,
+   "wpws": 2.87,
+   "met": true,
+   "lut": 6424,
+   "ff": 3393,
+   "dsp": 4,
+   "ramb18": 7,
+   "ramb36": 0
+  },
+  "fmax_mhz": 125.0,
+  "cycles": {
+   "single": [
+    1180,
+    1181
+   ],
+   "stream": [
+    793.0,
+    794.0
+   ]
+  },
+  "runs": [
+   {
+    "period": 8.0,
+    "wns": 0.036,
+    "whs": 0.083,
+    "levels": 7,
+    "wpws": 2.87,
+    "met": true,
+    "lut": 6424,
+    "ff": 3393,
+    "dsp": 4,
+    "ramb18": 7,
+    "ramb36": 0
+   }
+  ]
+ },
+ "zu4_res2": {
+  "part": "Zynq UltraScale+ XCZU4EV-1 (xczu4ev-sfvc784-1-e)",
+  "design": "FuseNTT_res_top, two sets",
+  "best": {
+   "period": 2.95,
+   "wns": 0.059,
+   "whs": 0.039,
+   "levels": 9,
+   "wpws": 0.902,
+   "met": true,
+   "lut": 4499,
+   "ff": 2400,
+   "dsp": 4,
+   "ramb18": 5,
+   "ramb36": 0
+  },
+  "fmax_mhz": 338.9830508474576,
+  "cycles": {
+   "single": [
+    1665,
+    1666
+   ],
+   "stream": [
+    1470.0,
+    1471.0
+   ]
+  },
+  "runs": [
+   {
+    "period": 2.9,
+    "wns": -0.037,
+    "whs": 0.031,
+    "levels": 9,
+    "wpws": 0.877,
+    "met": false,
+    "lut": 4508,
+    "ff": 2400,
+    "dsp": 4,
+    "ramb18": 5,
+    "ramb36": 0
+   },
+   {
+    "period": 2.95,
+    "wns": 0.059,
+    "whs": 0.039,
+    "levels": 9,
+    "wpws": 0.902,
+    "met": true,
+    "lut": 4499,
+    "ff": 2400,
+    "dsp": 4,
+    "ramb18": 5,
+    "ramb36": 0
+   },
+   {
+    "period": 3.05,
+    "wns": 0.104,
+    "whs": 0.046,
+    "levels": 9,
+    "wpws": 0.952,
+    "met": true,
+    "lut": 4499,
+    "ff": 2400,
+    "dsp": 4,
+    "ramb18": 5,
+    "ramb36": 0
+   },
+   {
+    "period": 3.2,
+    "wns": 0.169,
+    "whs": 0.039,
+    "levels": 11,
+    "wpws": 1.027,
+    "met": true,
+    "lut": 4499,
+    "ff": 2419,
+    "dsp": 4,
+    "ramb18": 5,
+    "ramb36": 0
+   }
+  ]
+ },
+ "zu4_res3": {
+  "part": "Zynq UltraScale+ XCZU4EV-1 (xczu4ev-sfvc784-1-e)",
+  "design": "FuseNTT_res_top, three sets",
+  "best": {
+   "period": 3.1,
+   "wns": 0.042,
+   "whs": 0.044,
+   "levels": 7,
+   "wpws": 0.977,
+   "met": true,
+   "lut": 4578,
+   "ff": 2440,
+   "dsp": 4,
+   "ramb18": 7,
+   "ramb36": 0
+  },
+  "fmax_mhz": 322.5806451612903,
+  "cycles": {
+   "single": [
+    1665,
+    1666
+   ],
+   "stream": [
+    1278.0,
+    1279.0
+   ]
+  },
+  "runs": [
+   {
+    "period": 3.1,
+    "wns": 0.042,
+    "whs": 0.044,
+    "levels": 7,
+    "wpws": 0.977,
+    "met": true,
+    "lut": 4578,
+    "ff": 2440,
+    "dsp": 4,
+    "ramb18": 7,
+    "ramb36": 0
+   }
+  ]
+ },
+ "zu4_perf3": {
+  "part": "Zynq UltraScale+ XCZU4EV-1 (xczu4ev-sfvc784-1-e)",
+  "design": "FuseNTT_top, three sets",
+  "best": {
+   "period": 3.4,
+   "wns": 0.303,
+   "whs": 0.029,
+   "levels": 8,
+   "wpws": 1.127,
+   "met": true,
+   "lut": 6341,
+   "ff": 3391,
+   "dsp": 4,
+   "ramb18": 7,
+   "ramb36": 0
+  },
+  "fmax_mhz": 294.11764705882354,
+  "cycles": {
+   "single": [
+    1180,
+    1181
+   ],
+   "stream": [
+    793.0,
+    794.0
+   ]
+  },
+  "runs": [
+   {
+    "period": 3.1,
+    "wns": -0.205,
+    "whs": 0.016,
+    "levels": 7,
+    "wpws": 0.977,
+    "met": false,
+    "lut": 6404,
+    "ff": 3391,
+    "dsp": 4,
+    "ramb18": 7,
+    "ramb36": 0
+   },
+   {
+    "period": 3.35,
+    "wns": -0.045,
+    "whs": 0.02,
+    "levels": 10,
+    "wpws": 1.102,
+    "met": false,
+    "lut": 6344,
+    "ff": 3391,
+    "dsp": 4,
+    "ramb18": 7,
+    "ramb36": 0
+   },
+   {
+    "period": 3.4,
+    "wns": 0.303,
+    "whs": 0.029,
+    "levels": 8,
+    "wpws": 1.127,
+    "met": true,
+    "lut": 6341,
+    "ff": 3391,
+    "dsp": 4,
+    "ramb18": 7,
+    "ramb36": 0
+   },
+   {
+    "period": 3.45,
+    "wns": 0.115,
+    "whs": 0.043,
+    "levels": 7,
+    "wpws": 1.152,
+    "met": true,
+    "lut": 6342,
+    "ff": 3394,
+    "dsp": 4,
+    "ramb18": 7,
+    "ramb36": 0
+   }
+  ]
+ }
+}

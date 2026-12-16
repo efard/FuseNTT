@@ -1,0 +1,40 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Thu Dec 10 15:54:47 2026
+| Host         : Lenovoflex5 running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file out/utilization_hier.rpt
+| Design       : lee_ntt_core
+| Device       : xc7a200tfbg484-2
+| Speed File   : -2
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------------+-----------------+------------+------------+---------+------+------+--------+--------+------------+
+|          Instance          |      Module     | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++----------------------------+-----------------+------------+------------+---------+------+------+--------+--------+------------+
+| lee_ntt_core               |           (top) |       2292 |       2201 |       0 |   91 | 1115 |      0 |      5 |          6 |
+|   (lee_ntt_core)           |           (top) |        244 |        203 |       0 |   41 |  336 |      0 |      1 |          0 |
+|   g_set[0].g_bank[0].u_ram |    lee_tdp_bram |         97 |         97 |       0 |    0 |    0 |      0 |      1 |          0 |
+|   g_set[0].g_bank[1].u_ram |  lee_tdp_bram_0 |        105 |        105 |       0 |    0 |    0 |      0 |      1 |          0 |
+|   g_set[1].g_bank[0].u_ram |  lee_tdp_bram_1 |        104 |        104 |       0 |    0 |    0 |      0 |      1 |          0 |
+|   g_set[1].g_bank[1].u_ram |  lee_tdp_bram_2 |        230 |        230 |       0 |    0 |    0 |      0 |      1 |          0 |
+|   u_but                    | lee_unified_but |       1529 |       1479 |       0 |   50 |  779 |      0 |      0 |          6 |
+|     (u_but)                | lee_unified_but |        812 |        762 |       0 |   50 |  611 |      0 |      0 |          0 |
+|     u_cm1                  |    lee_constmul |        205 |        205 |       0 |    0 |   48 |      0 |      0 |          0 |
+|     u_cm2                  |  lee_constmul_3 |        147 |        147 |       0 |    0 |   48 |      0 |      0 |          0 |
+|     u_mul0                 |      lee_mont17 |        205 |        205 |       0 |    0 |   36 |      0 |      0 |          3 |
+|     u_mul1                 |    lee_mont17_4 |        167 |        167 |       0 |    0 |   36 |      0 |      0 |          3 |
++----------------------------+-----------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

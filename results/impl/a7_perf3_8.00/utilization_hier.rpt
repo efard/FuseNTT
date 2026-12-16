@@ -1,0 +1,61 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Thu Dec 10 15:09:24 2026
+| Host         : Lenovoflex5 running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file out/utilization_hier.rpt
+| Design       : FuseNTT_top
+| Device       : xc7a200tfbg484-2
+| Speed File   : -2
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------------+----------------------------+------------+------------+---------+------+------+--------+--------+------------+
+|           Instance           |           Module           | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++------------------------------+----------------------------+------------+------------+---------+------+------+--------+--------+------------+
+| FuseNTT_top                  |                      (top) |       6424 |       6171 |      32 |  221 | 3393 |      0 |      7 |          4 |
+|   (FuseNTT_top)              |                      (top) |        149 |        117 |      32 |    0 |  117 |      0 |      0 |          0 |
+|   g_fused.u_core             |         ntru768_fused_core |       6276 |       6055 |       0 |  221 | 3276 |      0 |      7 |          4 |
+|     (g_fused.u_core)         |         ntru768_fused_core |        964 |        874 |       0 |   90 |  928 |      0 |      1 |          0 |
+|     g_fuse_early.u_r6        |                    r6_unit |       2529 |       2441 |       0 |   88 | 1433 |      0 |      0 |          0 |
+|       (g_fuse_early.u_r6)    |                    r6_unit |       1143 |       1055 |       0 |   88 | 1008 |      0 |      0 |          0 |
+|       g_tri[0].u_tri         |                    r6_cmul |        141 |        141 |       0 |    0 |   48 |      0 |      0 |          0 |
+|       g_tri[1].u_tri         |                 r6_cmul_11 |        141 |        141 |       0 |    0 |   48 |      0 |      0 |          0 |
+|       g_tri[2].u_tri         |                 r6_cmul_12 |        141 |        141 |       0 |    0 |   48 |      0 |      0 |          0 |
+|       g_w[0].u_w             |    r6_cmul__parameterized0 |        176 |        176 |       0 |    0 |   48 |      0 |      0 |          0 |
+|       g_w[1].u_w             | r6_cmul__parameterized0_13 |        176 |        176 |       0 |    0 |   48 |      0 |      0 |          0 |
+|       u_z2                   |    r6_cmul__parameterized1 |        176 |        176 |       0 |    0 |   47 |      0 |      0 |          0 |
+|       u_z3                   |    r6_cmul__parameterized2 |        128 |        128 |       0 |    0 |   44 |      0 |      0 |          0 |
+|       u_z4                   |    r6_cmul__parameterized3 |        184 |        184 |       0 |    0 |   47 |      0 |      0 |          0 |
+|       u_z5                   |    r6_cmul__parameterized4 |        148 |        148 |       0 |    0 |   47 |      0 |      0 |          0 |
+|     g_fuse_late.u_second     |              fast_but_dual |        627 |        611 |       0 |   16 |  292 |      0 |      0 |          2 |
+|       g_mul.u_mul0           |           intt_fast_mont_7 |         96 |         96 |       0 |    0 |   50 |      0 |      0 |          1 |
+|       g_mul.u_mul1           |           intt_fast_mont_8 |        100 |        100 |       0 |    0 |   50 |      0 |      0 |          1 |
+|       u_intt                 |            intt_fast_but_9 |        239 |        239 |       0 |    0 |  120 |      0 |      0 |          0 |
+|       u_ntt                  |            ntt_fast_but_10 |        192 |        176 |       0 |   16 |   72 |      0 |      0 |          0 |
+|     g_set[0].g_bank[0].u_ram |               lee_tdp_bram |        130 |        130 |       0 |    0 |    0 |      0 |      1 |          0 |
+|     g_set[0].g_bank[1].u_ram |             lee_tdp_bram_0 |        157 |        157 |       0 |    0 |    0 |      0 |      1 |          0 |
+|     g_set[1].g_bank[0].u_ram |             lee_tdp_bram_1 |        127 |        127 |       0 |    0 |    0 |      0 |      1 |          0 |
+|     g_set[1].g_bank[1].u_ram |             lee_tdp_bram_2 |        130 |        130 |       0 |    0 |    0 |      0 |      1 |          0 |
+|     g_set[2].g_bank[0].u_ram |             lee_tdp_bram_3 |        139 |        139 |       0 |    0 |    0 |      0 |      1 |          0 |
+|     g_set[2].g_bank[1].u_ram |             lee_tdp_bram_4 |        144 |        144 |       0 |    0 |    0 |      0 |      1 |          0 |
+|     g_triple.u_schedule      |                r8_schedule |        518 |        507 |       0 |   11 |  331 |      0 |      0 |          0 |
+|     u_but                    |            fast_but_dual_5 |        729 |        713 |       0 |   16 |  292 |      0 |      0 |          2 |
+|       g_mul.u_mul0           |             intt_fast_mont |        102 |        102 |       0 |    0 |   50 |      0 |      0 |          1 |
+|       g_mul.u_mul1           |           intt_fast_mont_6 |        114 |        114 |       0 |    0 |   50 |      0 |      0 |          1 |
+|       u_intt                 |              intt_fast_but |        304 |        304 |       0 |    0 |  120 |      0 |      0 |          0 |
+|       u_ntt                  |               ntt_fast_but |        211 |        195 |       0 |   16 |   72 |      0 |      0 |          0 |
+|     u_secondary_twiddles     |     dec_secondary_twiddles |         98 |         98 |       0 |    0 |    0 |      0 |      0 |          0 |
++------------------------------+----------------------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

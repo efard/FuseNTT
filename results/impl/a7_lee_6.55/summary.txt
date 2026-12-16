@@ -1,0 +1,1 @@
+design=lee part=xc7a200tfbg484-2 period_ns=6.55 wns_ns=0.160 whs_ns=0.061 fmax_mhz=156.5 levels=6 start=md_pipe_reg[14][x][22]/C end=g_set[1].g_bank[0].u_ram/mem_reg/ADDRBWRADDR[10]

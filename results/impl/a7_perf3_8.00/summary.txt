@@ -1,0 +1,1 @@
+design=perf3 part=xc7a200tfbg484-2 period_ns=8.00 wns_ns=0.036 whs_ns=0.083 fmax_mhz=125.6 levels=7 start=g_fused.u_core/layer_reg[2]/C end=g_fused.u_core/u_but/g_mul.u_mul1/t1_reg/A[12]

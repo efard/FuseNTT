@@ -1,0 +1,4 @@
+xsim 2024.1; lee_ntt_core (rtl/baseline) with tb/tb_lee_ntt_core.sv, vectors tests/lee
+LEE_CORE NTT vectors=8 core_cycles=1740 | INTT vectors=8 core_cycles=1740 | paper NTRU+768: 1740
+LEE_CORE_PASS
+negative: ERROR  NTT vec 0 coeff 5: got 1880 exp 1881, LEE_CORE_FAIL errors=2
