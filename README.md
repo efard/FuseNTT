@@ -1,6 +1,6 @@
 # FuseNTT
 
-This repo corresponds to the manuscript titled *FuseNTT: A Unified Stage-Fused Mixed-Radix NTT/INTT FPGA Accelerator for NTRU+*. FuseNTT is an FPGA accelerator for the forward and inverse number-theoretic transform (NTT / INTT) of NTRU+768 (n = 768, q = 3457). This repository holds the RTL, testbenches, test vectors, scripts, and results behind the FuseNTT paper. The pins are 64-bit ready/valid, with four signed 16-bit coefficients per beat.
+This repo corresponds to the manuscript titled **FuseNTT: A Unified Stage-Fused Mixed-Radix NTT/INTT FPGA Accelerator for NTRU+**. FuseNTT is an FPGA accelerator for the forward and inverse number-theoretic transform (NTT / INTT) of NTRU+768 (n = 768, q = 3457). This repository holds the RTL, testbenches, test vectors, scripts, and results behind the FuseNTT paper. The pins are 64-bit ready/valid, with four signed 16-bit coefficients per beat.
 
 ## Results
 
@@ -13,7 +13,7 @@ Artix-7 XC7A200T-2, the device of Lee et al., all designs in the same flow:
 | FuseNTT_res_top, three sets | 151.5 | 4,694 | 2,402 | 4 | 7 | 0 | 1,665 / 1,666 | 1,278 / 1,279 | 118,556 |
 | FuseNTT_top, three sets | 125.0 | 6,424 | 3,393 | 4 | 7 | 0 | 1,180 / 1,181 | 793 / 794 | 157,629 |
 
-Cycle counts come from XSim simulations of the testbenches in `tb/`, which check every output coefficient against the NTRU+ C reference. Fmax and area come from Vivado 2024.1 out-of-context place and route, at the shortest clock period tried that met setup, hold and pulse-width timing. NTT/s is Fmax divided by the cycles per NTT back to back. "One NTT / INTT" is a single transform at the pins, "Interval" is the spacing between transforms in a stream. Nothing was run on a board. The Lee et al. rebuild is a bare core with a 12-bit host port, so it has no pin-level cycle counts here; its 1,740 cycles per transform are in `results/lee_xsim.txt`. The XCZU4EV-1 results and every routed run are in `results/table.md`.
+Cycle counts come from XSim simulations of the testbenches in `tb/`, which check every output coefficient against the NTRU+ C reference. Fmax and area come from Vivado 2024.1 out-of-context place and route, at the shortest clock period tried that met setup, hold and pulse-width timing. NTT/s is Fmax divided by the cycles per NTT back-to-back. "One NTT / INTT" is a single transform at the pins, "Interval" is the spacing between transforms in a stream. Nothing was run on a board. The Lee et al. rebuild is a bare core with a 12-bit host port, so it has no pin-level cycle counts here; its 1,740 cycles per transform are in `results/lee_xsim.txt`. The XCZU4EV-1 results and every routed run are in `results/table.md`.
 
 ## Designs
 
