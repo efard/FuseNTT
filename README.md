@@ -1,6 +1,6 @@
 # FuseNTT
 
-This repo corresponds to the manuscript **FuseNTT: A Unified Stage-Fused Mixed-Radix NTT/INTT FPGA Accelerator for NTRU+**. FuseNTT is an FPGA accelerator for the forward and inverse number-theoretic transform (NTT / INTT) of NTRU+768 (n = 768, q = 3457). This repository holds the RTL, testbenches, test vectors, scripts, and results behind the FuseNTT paper. The pins are 64-bit ready/valid, with four signed 16-bit coefficients per beat.
+This repo corresponds to the manuscript titled *FuseNTT: A Unified Stage-Fused Mixed-Radix NTT/INTT FPGA Accelerator for NTRU+*. FuseNTT is an FPGA accelerator for the forward and inverse number-theoretic transform (NTT / INTT) of NTRU+768 (n = 768, q = 3457). This repository holds the RTL, testbenches, test vectors, scripts, and results behind the FuseNTT paper. The pins are 64-bit ready/valid, with four signed 16-bit coefficients per beat.
 
 ## Results
 
